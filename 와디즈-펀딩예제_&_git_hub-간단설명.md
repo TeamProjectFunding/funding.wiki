@@ -1,0 +1,2 @@
+### [와디즈 펀딩예제](https://docs.google.com/presentation/d/13Z5hPg4Jq6ggrifPKqKZg_rUvOCEHZNE32rlc5_xI7E/edit?usp=sharing)<br>
+### [git_hub예제](https://docs.google.com/presentation/d/1__X648YZ3YIExPTfkcFrqvWsX428bZCEU_OlMPBeOWg/edit)<br>
