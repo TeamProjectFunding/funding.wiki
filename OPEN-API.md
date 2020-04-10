@@ -11,6 +11,7 @@
 [톡톡 파트너센터](https://partner.talk.naver.com/accounts)<br>
 [톡톡 custom api호출](https://docs.ncloud.com/ko/chatbot/chatbot-2-5.html)<br>
 [톡톡 Chatbot Custom API Spec](https://docs.ncloud.com/ko/chatbot/chatbot-3-7.html)<br>
+[톡톡 챗봇 secret](https://apidocs.ncloud.com/ko/ai-application-service/chatbot/chatbot/ )<br>
 ### 깃플챗
 [깃플챗 홈](https://gitple.io/ko/)<br>
 [깃플챗 연동가이드](https://guide.gitple.io/#/web-sdk)<br>
