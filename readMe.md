@@ -8,7 +8,8 @@ DBMS : Oracle 11g Express Edition
 언어 : Java SE 8 Platform, HTML5, CSS, CSS3, JavaScript
 프레임워크 : Spring framework, Mybatis framework
 패턴 : MVC 패턴 MODEL 2
-오픈 Livrary : jQuery v3.4.1, kakao login API, Naver login API, Daum postcode API,SweetAlert API
+오픈 Livrary : jQuery v3.4.1, kakao login API, Naver login API, 
+Daum postcode API,SweetAlert API
 프로젝트 소개 : 기업 회원, 일반 회원, 관리자로 나누어 실제 펀딩 사이트를 구현하였다.
 </pre>
 ------
